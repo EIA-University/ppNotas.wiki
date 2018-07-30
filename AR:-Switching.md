@@ -31,3 +31,5 @@ Las redes se congestionan generalmente por:
 - Tecnología de redes y computadores cada vez más potentes
 - Volumen de tráfico de la red cada vez mayor
 - Aplicaciones con alta demanda de ancho de banda
+
+[→ VLANs](https://github.com/EIA-University/ppNotas/wiki/AR:-VLANs)
