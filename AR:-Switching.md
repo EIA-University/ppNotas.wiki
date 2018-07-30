@@ -32,4 +32,4 @@ Las redes se congestionan generalmente por:
 - Volumen de tráfico de la red cada vez mayor
 - Aplicaciones con alta demanda de ancho de banda
 
-[→ VLANs](https://github.com/EIA-University/ppNotas/wiki/AR:-VLANs)
+[Administración Redes Home← ](/EIA-University/ppNotas/wiki/Administraci%C3%B3n-de-Redes)    [ →VLANs](/EIA-University/ppNotas/wiki/AR:-VLANs)
