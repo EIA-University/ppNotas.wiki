@@ -4,3 +4,4 @@
 1. [Switching](/EIA-University/ppNotas/wiki/AR:-Switching)
 2. [VLANs](/EIA-University/ppNotas/wiki/AR:-VLANs)
 3. [Enlace Troncal](/EIA-University/ppNotas/wiki/AR:-Enlace-Troncal)
+4. [Routing](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
